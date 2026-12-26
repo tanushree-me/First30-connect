@@ -1,0 +1,11 @@
+{
+  "sector": "Coimbatore, Tamil Nadu",
+  "shelters": [
+    { "name": "Saravanampatti Govt School", "lat": 11.0300, "lon": 76.9950, "beds": 45, "food_packs": 120, "blankets_surplus": 50 },
+    { "name": "Gandhipuram Community Hall", "lat": 11.0183, "lon": 76.9665, "beds": 18, "food_packs": 60, "blankets_surplus": 25 }
+  ],
+  "silent_zones": [
+    { "name": "RS Puram East Lane 4 (0 Check-ins)", "lat": 11.0080, "lon": 76.9480 },
+    { "name": "Peelamedu Block 4 (0 Check-ins)", "lat": 11.0280, "lon": 77.0020 }
+  ]
+}
